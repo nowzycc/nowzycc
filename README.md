@@ -114,21 +114,21 @@ Using collected profiles to drive SimGrid / WRENCH-style simulation, so that pro
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                83 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
-🌆 Daytime                173 commits         ████████░░░░░░░░░░░░░░░░░   31.68 % 
-🌃 Evening                253 commits         ████████████░░░░░░░░░░░░░   46.34 % 
-🌙 Night                  37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
+🌞 Morning                86 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.66 % 
+🌆 Daytime                173 commits         ████████░░░░░░░░░░░░░░░░░   31.51 % 
+🌃 Evening                253 commits         ████████████░░░░░░░░░░░░░   46.08 % 
+🌙 Night                  37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   88 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.12 % 
-Tuesday                  111 commits         █████░░░░░░░░░░░░░░░░░░░░   20.33 % 
-Wednesday                49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.97 % 
-Thursday                 122 commits         ██████░░░░░░░░░░░░░░░░░░░   22.34 % 
-Friday                   35 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
-Saturday                 83 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
-Sunday                   58 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.62 % 
+Monday                   88 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
+Tuesday                  111 commits         █████░░░░░░░░░░░░░░░░░░░░   20.22 % 
+Wednesday                49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.93 % 
+Thursday                 125 commits         ██████░░░░░░░░░░░░░░░░░░░   22.77 % 
+Friday                   35 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
+Saturday                 83 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.12 % 
+Sunday                   58 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.56 % 
 ```
 
 
@@ -138,20 +138,20 @@ Sunday                   58 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    15 hrs 17 mins      ███████████░░░░░░░░░░░░░░   43.84 % 
-Markdown                 11 hrs 38 mins      ████████░░░░░░░░░░░░░░░░░   33.41 % 
-RPMSpec                  3 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-Python                   2 hrs 1 min         █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
-C++                      53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
+Other                    18 hrs 23 mins      ████████████░░░░░░░░░░░░░   49.29 % 
+Markdown                 11 hrs 16 mins      ████████░░░░░░░░░░░░░░░░░   30.23 % 
+RPMSpec                  3 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
+Python                   2 hrs               █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
+JavaScript               47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
 
 🔥 Editors: 
-VS Code                  24 hrs 24 mins      ██████████████████░░░░░░░   70.02 % 
-OpenCode                 7 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   21.05 % 
-Opencode Cli             2 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
-Codex Vscode             34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
+VS Code                  24 hrs 51 mins      █████████████████░░░░░░░░   66.63 % 
+OpenCode                 7 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   19.52 % 
+Opencode Cli             4 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
+Codex Vscode             32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
 
 💻 Operating System: 
-WSL                      34 hrs 51 mins      █████████████████████████   100.00 % 
+WSL                      37 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -171,7 +171,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/nowzycc/nowzycc/main/assets/bar_graph.png)
 
 
- Last Updated on 29/11/2026 00:39:56 UTC
+ Last Updated on 30/11/2026 01:25:09 UTC
 <!--END_SECTION:waka-->
 
 </details>
