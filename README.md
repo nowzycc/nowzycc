@@ -138,20 +138,20 @@ Sunday                   58 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    18 hrs 23 mins      ████████████░░░░░░░░░░░░░   49.29 % 
-Markdown                 11 hrs 16 mins      ████████░░░░░░░░░░░░░░░░░   30.23 % 
-RPMSpec                  3 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
-Python                   2 hrs               █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
-JavaScript               47 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
+Other                    17 hrs 24 mins      ████████████████░░░░░░░░░   62.50 % 
+Markdown                 8 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   31.19 % 
+Python                   41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
+RPMSpec                  39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
+JavaScript               23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
 
 🔥 Editors: 
-VS Code                  24 hrs 51 mins      █████████████████░░░░░░░░   66.63 % 
-OpenCode                 7 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   19.52 % 
-Opencode Cli             4 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
-Codex Vscode             32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
+VS Code                  18 hrs 57 mins      █████████████████░░░░░░░░   68.06 % 
+Opencode Cli             4 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
+OpenCode                 3 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
+Codex Vscode             32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 
 💻 Operating System: 
-WSL                      37 hrs 17 mins      █████████████████████████   100.00 % 
+WSL                      27 hrs 51 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -171,7 +171,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/nowzycc/nowzycc/main/assets/bar_graph.png)
 
 
- Last Updated on 30/11/2026 01:25:09 UTC
+ Last Updated on 01/12/2026 09:30:33 UTC
 <!--END_SECTION:waka-->
 
 </details>
