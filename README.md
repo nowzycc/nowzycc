@@ -97,13 +97,13 @@ Using collected profiles to drive SimGrid / WRENCH-style simulation, so that pro
 <summary>WakaTime stats</summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-678%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-680%20hrs%2033%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 12.9 kB Used in GitHub's Storage 
  > 
-> 🏆 706 Contributions in the Year 2026
+> 🏆 710 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -114,21 +114,21 @@ Using collected profiles to drive SimGrid / WRENCH-style simulation, so that pro
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                88 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.94 % 
-🌆 Daytime                173 commits         ████████░░░░░░░░░░░░░░░░░   31.34 % 
-🌃 Evening                254 commits         ████████████░░░░░░░░░░░░░   46.01 % 
-🌙 Night                  37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
+🌞 Morning                92 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.55 % 
+🌆 Daytime                173 commits         ████████░░░░░░░░░░░░░░░░░   31.12 % 
+🌃 Evening                254 commits         ███████████░░░░░░░░░░░░░░   45.68 % 
+🌙 Night                  37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   88 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.94 % 
-Tuesday                  111 commits         █████░░░░░░░░░░░░░░░░░░░░   20.11 % 
-Wednesday                49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
-Thursday                 128 commits         ██████░░░░░░░░░░░░░░░░░░░   23.19 % 
-Friday                   35 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
-Saturday                 83 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
-Sunday                   58 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.51 % 
+Monday                   88 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
+Tuesday                  111 commits         █████░░░░░░░░░░░░░░░░░░░░   19.96 % 
+Wednesday                49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
+Thursday                 132 commits         ██████░░░░░░░░░░░░░░░░░░░   23.74 % 
+Friday                   35 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
+Saturday                 83 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
+Sunday                   58 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
 ```
 
 
@@ -138,17 +138,18 @@ Sunday                   58 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    55 hrs 51 mins      ███████████████████████░░   93.15 % 
-Markdown                 4 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.85 % 
+Other                    54 hrs 37 mins      ███████████████████████░░   90.25 % 
+Markdown                 5 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.62 % 
+JSON                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 🔥 Editors: 
-Opencode Cli             33 hrs 37 mins      ██████████████░░░░░░░░░░░   56.09 % 
-VS Code                  16 hrs 12 mins      ███████░░░░░░░░░░░░░░░░░░   27.04 % 
-Codex Vscode             10 hrs 5 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.83 % 
-OpenCode                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Opencode Cli             33 hrs 37 mins      ██████████████░░░░░░░░░░░   55.57 % 
+VS Code                  14 hrs 46 mins      ██████░░░░░░░░░░░░░░░░░░░   24.42 % 
+Codex Vscode             12 hrs 5 mins       █████░░░░░░░░░░░░░░░░░░░░   19.99 % 
+OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 💻 Operating System: 
-WSL                      59 hrs 57 mins      █████████████████████████   100.00 % 
+WSL                      60 hrs 31 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -168,7 +169,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/nowzycc/nowzycc/main/assets/bar_graph.png)
 
 
- Last Updated on 03/12/2026 20:41:46 UTC
+ Last Updated on 05/12/2026 02:03:14 UTC
 <!--END_SECTION:waka-->
 
 </details>
