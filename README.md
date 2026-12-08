@@ -103,7 +103,7 @@ Using collected profiles to drive SimGrid / WRENCH-style simulation, so that pro
 
 > 📦 12.9 kB Used in GitHub's Storage 
  > 
-> 🏆 710 Contributions in the Year 2026
+> 🏆 712 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -114,21 +114,21 @@ Using collected profiles to drive SimGrid / WRENCH-style simulation, so that pro
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                92 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.55 % 
-🌆 Daytime                173 commits         ████████░░░░░░░░░░░░░░░░░   31.12 % 
-🌃 Evening                254 commits         ███████████░░░░░░░░░░░░░░   45.68 % 
-🌙 Night                  37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
+🌞 Morning                94 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.85 % 
+🌆 Daytime                173 commits         ████████░░░░░░░░░░░░░░░░░   31.00 % 
+🌃 Evening                254 commits         ███████████░░░░░░░░░░░░░░   45.52 % 
+🌙 Night                  37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   88 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
-Tuesday                  111 commits         █████░░░░░░░░░░░░░░░░░░░░   19.96 % 
-Wednesday                49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
-Thursday                 132 commits         ██████░░░░░░░░░░░░░░░░░░░   23.74 % 
-Friday                   35 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
-Saturday                 83 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-Sunday                   58 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
+Monday                   88 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.77 % 
+Tuesday                  111 commits         █████░░░░░░░░░░░░░░░░░░░░   19.89 % 
+Wednesday                49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.78 % 
+Thursday                 134 commits         ██████░░░░░░░░░░░░░░░░░░░   24.01 % 
+Friday                   35 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
+Saturday                 83 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.87 % 
+Sunday                   58 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
 ```
 
 
@@ -138,17 +138,17 @@ Sunday                   58 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    40 hrs 57 mins      ██████████████████████░░░   87.68 % 
-Markdown                 5 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
-JSON                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
+Other                    32 hrs 55 mins      ██████████████████████░░░   89.12 % 
+Markdown                 3 hrs 56 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
+JSON                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 
 🔥 Editors: 
-Opencode Cli             26 hrs 40 mins      ██████████████░░░░░░░░░░░   57.10 % 
-Codex Vscode             11 hrs 16 mins      ██████░░░░░░░░░░░░░░░░░░░   24.14 % 
-VS Code                  8 hrs 45 mins       █████░░░░░░░░░░░░░░░░░░░░   18.76 % 
+Opencode Cli             17 hrs 46 mins      ████████████░░░░░░░░░░░░░   48.09 % 
+Codex Vscode             10 hrs 53 mins      ███████░░░░░░░░░░░░░░░░░░   29.49 % 
+VS Code                  8 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   22.42 % 
 
 💻 Operating System: 
-WSL                      46 hrs 43 mins      █████████████████████████   100.00 % 
+WSL                      36 hrs 56 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -168,7 +168,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/nowzycc/nowzycc/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 01:20:01 UTC
+ Last Updated on 08/12/2026 07:08:08 UTC
 <!--END_SECTION:waka-->
 
 </details>
