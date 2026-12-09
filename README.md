@@ -138,17 +138,17 @@ Sunday                   58 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    32 hrs 55 mins      ██████████████████████░░░   89.12 % 
-Markdown                 3 hrs 56 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
-JSON                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+Other                    18 hrs 51 mins      █████████████████████░░░░   85.70 % 
+Markdown                 3 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
+JSON                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
 
 🔥 Editors: 
-Opencode Cli             17 hrs 46 mins      ████████████░░░░░░░░░░░░░   48.09 % 
-Codex Vscode             10 hrs 53 mins      ███████░░░░░░░░░░░░░░░░░░   29.49 % 
-VS Code                  8 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   22.42 % 
+Codex Vscode             10 hrs 52 mins      ████████████░░░░░░░░░░░░░   49.42 % 
+Opencode Cli             6 hrs 43 mins       ████████░░░░░░░░░░░░░░░░░   30.52 % 
+VS Code                  4 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   20.06 % 
 
 💻 Operating System: 
-WSL                      36 hrs 56 mins      █████████████████████████   100.00 % 
+WSL                      22 hrs              █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -168,7 +168,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/nowzycc/nowzycc/main/assets/bar_graph.png)
 
 
- Last Updated on 08/12/2026 07:08:08 UTC
+ Last Updated on 09/12/2026 04:46:07 UTC
 <!--END_SECTION:waka-->
 
 </details>
