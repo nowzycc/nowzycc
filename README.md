@@ -138,27 +138,27 @@ Sunday                   58 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    18 hrs 51 mins      █████████████████████░░░░   85.70 % 
-Markdown                 3 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
-JSON                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+Other                    6 hrs 54 mins       █████████████████░░░░░░░░   68.69 % 
+Markdown                 3 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   30.50 % 
+JSON                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
 
 🔥 Editors: 
-Codex Vscode             10 hrs 52 mins      ████████████░░░░░░░░░░░░░   49.42 % 
-Opencode Cli             6 hrs 43 mins       ████████░░░░░░░░░░░░░░░░░   30.52 % 
-VS Code                  4 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   20.06 % 
+Codex Vscode             7 hrs 24 mins       ██████████████████░░░░░░░   73.71 % 
+Opencode Cli             1 hr 44 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.37 % 
+VS Code                  53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.93 % 
 
 💻 Operating System: 
-WSL                      22 hrs              █████████████████████████   100.00 % 
+WSL                      10 hrs 3 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   10 repos            ██████████░░░░░░░░░░░░░░░   40.00 % 
-JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
-C                        2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
-Makefile                 1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
-Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+Python                   10 repos            ██████████░░░░░░░░░░░░░░░   41.67 % 
+JavaScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
+C                        1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+Makefile                 1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
 ```
 
 
@@ -168,7 +168,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/nowzycc/nowzycc/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 04:46:07 UTC
+ Last Updated on 10/12/2026 08:42:26 UTC
 <!--END_SECTION:waka-->
 
 </details>
