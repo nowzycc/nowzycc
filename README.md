@@ -101,9 +101,9 @@ Using collected profiles to drive SimGrid / WRENCH-style simulation, so that pro
 
 **🐱 My GitHub Data** 
 
-> 📦 12.9 kB Used in GitHub's Storage 
+> 📦 13.0 kB Used in GitHub's Storage 
  > 
-> 🏆 782 Contributions in the Year 2026
+> 🏆 783 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -114,21 +114,21 @@ Using collected profiles to drive SimGrid / WRENCH-style simulation, so that pro
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                145 commits         ██████░░░░░░░░░░░░░░░░░░░   23.81 % 
-🌆 Daytime                173 commits         ███████░░░░░░░░░░░░░░░░░░   28.41 % 
-🌃 Evening                254 commits         ██████████░░░░░░░░░░░░░░░   41.71 % 
-🌙 Night                  37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
+🌞 Morning                151 commits         ██████░░░░░░░░░░░░░░░░░░░   24.55 % 
+🌆 Daytime                173 commits         ███████░░░░░░░░░░░░░░░░░░   28.13 % 
+🌃 Evening                254 commits         ██████████░░░░░░░░░░░░░░░   41.30 % 
+🌙 Night                  37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.02 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   88 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.45 % 
-Tuesday                  111 commits         █████░░░░░░░░░░░░░░░░░░░░   18.23 % 
-Wednesday                49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
-Thursday                 185 commits         ████████░░░░░░░░░░░░░░░░░   30.38 % 
-Friday                   35 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
-Saturday                 83 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
-Sunday                   58 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+Monday                   88 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
+Tuesday                  111 commits         █████░░░░░░░░░░░░░░░░░░░░   18.05 % 
+Wednesday                49 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.97 % 
+Thursday                 191 commits         ████████░░░░░░░░░░░░░░░░░   31.06 % 
+Friday                   35 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
+Saturday                 83 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
+Sunday                   58 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
 ```
 
 
@@ -164,7 +164,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/nowzycc/nowzycc/main/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 09:43:38 UTC
+ Last Updated on 17/12/2026 01:26:10 UTC
 <!--END_SECTION:waka-->
 
 </details>
